@@ -2,10 +2,10 @@ import { SvelteKitWeb, defineConfig } from 'stacktape';
 
 export default defineConfig(() => {
   const web = new SvelteKitWeb({
-    appDirectory: './'
+    appDirectory: './',
   });
 
   return {
-    resources: { web }
+    resources: { web },
   };
 });
